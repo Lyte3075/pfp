@@ -1,36 +1,38 @@
 # Lyte profile picture
 
-This repository provides one stable profile-picture URL. Use the SVG directly wherever the site accepts SVGs:
+This repository provides stable URLs for Lyte3075’s current GitHub profile picture.
+
+## URLs
+
+**Most compatible — use this when a service accepts an image URL:**
 
 ```
-https://lyte3075.github.io/pfp/pfp.svg
+https://github.com/Lyte3075.png?size=512
 ```
 
-The raw GitHub URL is also available:
+GitHub keeps that URL pointed at the account’s current avatar, so it changes automatically when the GitHub profile picture changes.
+
+**SVG wrapper:**
 
 ```
 https://raw.githubusercontent.com/Lyte3075/pfp/main/pfp.svg
 ```
 
-## Update the picture
+The wrapper embeds the GitHub avatar URL, so browsers that support external images inside SVGs will also show the current GitHub avatar. It intentionally never needs editing.
 
-Keep the filename **pfp.svg**. Edit or replace that file on the `main` branch; every place using its stable URL will pick up the new image after its cache refreshes.
-
-The included `index.html` is a simple preview page at:
+The included `index.html` preview will be available at the following URL after GitHub Pages is enabled:
 
 ```
 https://lyte3075.github.io/pfp/
 ```
+
+## Important compatibility note
+
+Some services block an SVG from loading an image hosted on another site. For a profile-photo field, use the direct GitHub image URL above; it is the most reliable way to always show the current GitHub avatar. Services can still cache profile images, so their refresh timing is outside this repository’s control.
 
 ## Turn on GitHub Pages
 
 1. Open the repository’s **Settings** → **Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
 3. Select the `main` branch and the `/(root)` folder, then save.
-4. Wait for GitHub to publish the site, then use the URLs above.
-
-## Notes
-
-- Some apps do not allow SVG profile pictures. For those, export the same artwork to PNG and keep a separate stable `pfp.png` URL.
-- Services may cache profile images. If a service does not refresh promptly, re-upload the image there or, only if necessary, use a versioned URL such as `pfp.svg?v=2`.
-- The SVG intentionally contains no script or remote image dependency, so it works consistently when embedded.
+4. Wait for GitHub to publish the site.
