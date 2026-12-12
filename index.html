@@ -15,11 +15,16 @@
 </head>
 <body>
   <main>
-    <img src="./pfp.svg" alt="Lyte3075’s profile picture">
+    <img id="github-avatar" src="https://github.com/Lyte3075.png?size=512" alt="Lyte3075’s profile picture">
     <h1>Lyte3075’s pfp</h1>
-    <p>This page always displays the current <code>pfp.svg</code> from this repository.</p>
-    <code>https://github.com/Lyte3075/pfp/tree/main/pfp.svg</code>
-    <p><a href="./pfp.svg">image source</a> · <a href="https://github.com/Lyte3075/pfp">source repo</a></p>
+    <p>This page loads the current picture from Lyte3075’s GitHub profile every time it is opened.</p>
+    <code>https://github.com/Lyte3075.png?size=512</code>
+    <p><a href="./pfp.svg">SVG wrapper</a> · <a href="https://github.com/Lyte3075/pfp">source repo</a></p>
   </main>
+  <script>
+    // Avoid browser image-cache reuse when the page is reloaded.
+    document.getElementById('github-avatar').src =
+      'https://github.com/Lyte3075.png?size=512&refresh=' + Date.now();
+  </script>
 </body>
 </html>
