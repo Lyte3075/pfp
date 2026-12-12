@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Lyte profile picture</title>
+  <desc id="desc">A violet and cyan geometric avatar with the letter L.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="404" cy="104" r="116" fill="#fff" fill-opacity=".15"/>
+  <circle cx="96" cy="420" r="156" fill="#0f172a" fill-opacity=".13"/>
+  <g filter="url(#shadow)">
+    <path d="M170 126h74v186h112v74H170z" fill="#fff"/>
+    <path d="M256 126h86l-98 186h-86z" fill="#e0f2fe" fill-opacity=".82"/>
+  </g>
+</svg>
