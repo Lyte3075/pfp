@@ -1,4 +1,4 @@
-# Lyte profile picture
+# Lyte3075's profile picture
 
 This repository provides stable URLs for Lyte3075’s current GitHub profile picture.
 
